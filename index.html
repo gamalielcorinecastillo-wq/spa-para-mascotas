@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Spa de Mascotas</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="login-section" class="view">
+<h2>Inicio de Sesión</h2>
+<form id="loginForm">
+<input type="text" id="usuario" placeholder="Usuario" required />
+<input type="password" id="password" placeholder="Contraseña" required />
+<button type="submit">Ingresar</button>
+</form>
+</div>
+
+
+<nav id="navbar" class="hidden">
+<button data-view="registro">Registro</button>
+<button data-view="agenda">Agenda</button>
+<button data-view="carrito">Carrito</button>
+<button id="logout">Cerrar Sesión</button>
+</nav>
+
+
+<div id="registro" class="view hidden">
+<h2>Registro de Dueños</h2>
+<form id="formDueno">
+<input type="text" placeholder="Nombre" required />
+<input type="text" placeholder="Teléfono" required />
+<input type="email" placeholder="Correo" required />
+<button>Guardar Dueño</button>
+</form>
+
+
+<h2>Registro de Mascotas</h2>
+<form id="formMascota">
+<input type="text" placeholder="Nombre" required />
+<input type="text" placeholder="Especie" required />
+<input type="text" placeholder="Raza" required />
+<button>Guardar Mascota</button>
+</form>
+</div>
+
+
+<div id="agenda" class="view hidden">
+<h2>Agenda de Servicios</h2>
+<form id="formAgenda">
+<input type="date" required />
+<input type="time" required />
+<input type="text" placeholder="Mascota" required />
+<input type="text" placeholder="Servicio" required />
+<button>Agendar</button>
+</form>
+<ul id="listaAgenda"></ul>
+</div>
+
+
+<div id="carrito" class="view hidden">
+<h2>Catálogo</h2>
+<div id="catalogo"></div>
+
+
+<h2>Carrito de Compras</h2>
+<ul id="listaCarrito"></ul>
+<p id="totales"></p>
+</div>
+
+
+<script src="js/app.js"></script>
+</body>
+</html>
